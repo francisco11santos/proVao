@@ -1,0 +1,8 @@
+flask
+opencv-python
+pillow
+reportlab
+opencv
+numpy
+mediapipe
+imutils
